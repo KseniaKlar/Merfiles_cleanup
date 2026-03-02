@@ -1,0 +1,34 @@
+Entry,Entry Name,Protein names,Organism
+A0A1W1W7J0,A0A1W1W7J0_SULTA,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Sulfobacillus thermosulfidooxidans (strain DSM 9293 / VKM B-1269 / AT-1)
+A0A2T2WCQ0,A0A2T2WCQ0_9FIRM,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Sulfobacillus acidophilus
+A0A2T2WDD5,A0A2T2WDD5_9FIRM,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Sulfobacillus acidophilus
+A0A2T2WV31,A0A2T2WV31_9FIRM,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Sulfobacillus benefaciens
+A0A2T2X046,A0A2T2X046_SULTH,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Sulfobacillus thermosulfidooxidans
+A0A6F8ZD19,A0A6F8ZD19_9FIRM,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Candidatus Hydrogenisulfobacillus filiaventi
+A0A6F8ZEM5,A0A6F8ZEM5_9FIRM,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Candidatus Hydrogenisulfobacillus filiaventi
+A0A7Y0L2J0,A0A7Y0L2J0_9FIRM,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Sulfobacillus harzensis
+A0A941HQN4,A0A941HQN4_9CLOT,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Proteiniclasticum sediminis
+A0AA35G7F7,A0AA35G7F7_9FIRM,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Caldinitratiruptor microaerophilus
+E6SH53,E6SH53_THEM7,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Thermaerobacter marianensis (strain ATCC 700841 / DSM 12885 / JCM 10246 / 7p75a)
+G8TUB3,G8TUB3_SULAD,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Sulfobacillus acidophilus (strain ATCC 700253 / DSM 10332 / NAL)
+Q9S0Y8,Q9S0Y8_CLOBU,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Clostridium butyricum
+W8TI82,W8TI82_PEPAC,Mercuric reductase (EC 1.16.1.1) (Hg(II) reductase),Peptoclostridium acidaminophilum DSM 3953
+A0A031WDZ6,A0A031WDZ6_CLODI,"Mercuric reductase (EC 1.16.1.1) (NAD(P)/FAD-dependent oxidoreductase) (Putative pyridine nucleotide-disulfide oxidoreductase ykgC) (Putative pyridine nucleotide-disulphide oxidoreductase, class I) (Pyridine nucleotide-disulfide oxidoreductase, class I)",Clostridioides difficile (Peptoclostridium difficile)
+A0A174IRN7,A0A174IRN7_9FIRM,Pyridine nucleotide-disulfide oxidoreductase (EC 1.16.1.1),Hungatella hathewayi
+A0A174MZC4,A0A174MZC4_9FIRM,Mercuric reductase (EC 1.16.1.1),Faecalicatena contorta
+A0A1C6GC36,A0A1C6GC36_9FIRM,Mercuric reductase (EC 1.16.1.1),uncultured Anaerotruncus sp
+A0A1E3ABX8,A0A1E3ABX8_9FIRM,Mercuric reductase (EC 1.16.1.1) (Pyridine nucleotide-disulfide oxidoreductase),Eisenbergiella tayi
+A0A1E3AVJ2,A0A1E3AVJ2_9FIRM,Mercuric reductase (EC 1.16.1.1),Eisenbergiella tayi
+A0A2X2Y3V6,A0A2X2Y3V6_CLOPF,Pyridine nucleotide-disulfide oxidoreductase (EC 1.16.1.1),Clostridium perfringens
+A0A2X3C3S1,A0A2X3C3S1_CLOPF,Pyridine nucleotide-disulfide oxidoreductase (EC 1.16.1.1),Clostridium perfringens
+A0A4U8QC41,A0A4U8QC41_9FIRM,Mercuric reductase (EC 1.16.1.1),Robinsoniella peoriensis
+A0A6N2SQK0,A0A6N2SQK0_CLOIN,Mercuric reductase (EC 1.16.1.1),Clostridium innocuum
+A0A6N2XRJ7,A0A6N2XRJ7_9FIRM,Mercuric reductase (EC 1.16.1.1),Enterocloster bolteae
+A0A6N3BU74,A0A6N3BU74_EUBLI,Mercuric reductase (EC 1.16.1.1),Eubacterium limosum
+A0A6N3FJU2,A0A6N3FJU2_CLOBU,Mercuric reductase (EC 1.16.1.1),Clostridium butyricum
+A0A6N3I5Q0,A0A6N3I5Q0_9FIRM,Mercuric reductase (EC 1.16.1.1),Hungatella hathewayi
+A6TMM7,A6TMM7_ALKMQ,Mercuric transport protein MerT (Mercury ion transport protein),Alkaliphilus metalliredigens (strain QYMF)
+C2KYM3,C2KYM3_9FIRM,Pyridine nucleotide-disulfide oxidoreductase (EC 1.16.1.1),Oribacterium sinus F0268
+A0A162TQ47,A0A162TQ47_9CLOT,Mercuric reductase (EC 1.16.1.1),Clostridium magnum DSM 2767
+A0A2T2X8F3,A0A2T2X8F3_9FIRM,Mercury(II) reductase,Sulfobacillus benefaciens
+Q9S171,Q9S171_CLOBU,Mercuric reductase,Clostridium butyricum
